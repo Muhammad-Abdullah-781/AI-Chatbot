@@ -2,7 +2,6 @@
 
 > Your Personal Cybersecurity Awareness Assistant
 
-Built for **InnoViast Week 1 Assignment** — AI Solutions Engineering Track
 
 ---
 
